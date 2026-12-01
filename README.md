@@ -66,3 +66,12 @@ brew tap FelixKratz/formulae
 brew install borders
 stow aerospace
 ```
+
+### Ghostty
+
+I use [Ghostty](https://ghostty.org/) as my terminal.
+
+```bash
+brew install --cask ghostty
+stow ghostty
+```
