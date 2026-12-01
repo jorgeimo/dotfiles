@@ -13,7 +13,7 @@ brew install stow
 Then I usually clone the repo to a `~/.dotfiles` folder:
 
 ```bash
-git clone git@github.com:xkill-9/dotfiles.git ~/.dotfiles
+git clone --recurse-submodules git@github.com:jorgeimo/dotfiles.git ~/.dotfiles
 ```
 
 It doesn't really matter what name you choose as long as is a sub-folder of your home folder.
@@ -30,7 +30,7 @@ Where `[config]` is the name of one of the tools I have a configuration for.
 
 ### nvim
 
-My configuration for nvim, you probably don't want this as is very tailored to my work, I based my config on [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) so I would recommend looking into that instead.
+My configuration for nvim, you probably don't want this as is very tailored to my work, I based my config on [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) so I would recommend looking into that instead. It lives in a submodule pointing to [jorgeimo/kickstart.nvim](https://github.com/jorgeimo/kickstart.nvim).
 
 ```bash
 stow nvim
@@ -48,37 +48,21 @@ stow zsh
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 ```
 
-#### Starship
+#### oh-my-posh
 
-I use [Starship](https://starship.rs/) as my shell prompt so you'll need to install it as well:
+I use [oh-my-posh](https://ohmyposh.dev/) with its built-in `tokyonight_storm` theme as my shell prompt:
 
 ```bash
-brew install starship
-stow starship
+brew install jandedobbeleer/oh-my-posh/oh-my-posh
 ```
 
-#### NVM
+### AeroSpace
 
-Handle different versions of NPM
-
-```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
-```
-
-### kitty
-
-I use [kitty](https://sw.kovidgoyal.net/kitty/) as my terminal emulator. To install it run:
+I use [AeroSpace](https://github.com/nikitabobko/AeroSpace) as my tiling window manager, with [JankyBorders](https://github.com/FelixKratz/JankyBorders) to highlight the focused window:
 
 ```bash
-curl -L https://sw.kovidgoyal.net/kitty/installer.sh | sh /dev/stdin
-stow kitty
-```
-
-### Ghostty
-
-I'm trying out [Ghostty](https://ghostty.org/), let's see if it'll replace kitty as my terminal.
-
-```bash
-brew install --cask ghostty
-stow ghostty
+brew install --cask nikitabobko/tap/aerospace
+brew tap FelixKratz/formulae
+brew install borders
+stow aerospace
 ```
