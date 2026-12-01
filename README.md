@@ -56,6 +56,15 @@ I use [oh-my-posh](https://ohmyposh.dev/) with its built-in `tokyonight_storm` t
 brew install jandedobbeleer/oh-my-posh/oh-my-posh
 ```
 
+#### fnm
+
+I use [fnm](https://github.com/Schniz/fnm) to manage Node.js versions. `.zshrc` loads it automatically if it's installed:
+
+```bash
+brew install fnm
+fnm install --lts
+```
+
 ### AeroSpace
 
 I use [AeroSpace](https://github.com/nikitabobko/AeroSpace) as my tiling window manager, with [JankyBorders](https://github.com/FelixKratz/JankyBorders) to highlight the focused window:
