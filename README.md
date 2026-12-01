@@ -26,20 +26,6 @@ stow [config]
 
 Where `[config]` is the name of one of the tools I have a configuration for.
 
-## Homebrew packages
-
-The `Brewfile` lists everything I install with Homebrew (plus a few global npm and cargo packages). To install it all on a new machine:
-
-```bash
-brew bundle --file ~/.dotfiles/Brewfile
-```
-
-To update it after installing or removing something:
-
-```bash
-brew bundle dump --force --file ~/.dotfiles/Brewfile
-```
-
 ## Tools
 
 ### nvim
