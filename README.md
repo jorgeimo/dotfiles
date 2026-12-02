@@ -36,6 +36,14 @@ My configuration for nvim, you probably don't want this as is very tailored to m
 stow nvim
 ```
 
+System dependencies that Mason and nvim-treesitter need to install everything:
+
+```bash
+brew install tree-sitter-cli   # nvim-treesitter compiles parsers with the `tree-sitter` CLI
+brew install python            # basedpyright and django-language-server need Python >= 3.10
+fnm install --lts              # npm-based tools (html/css/json LSPs, oxlint, oxfmt)
+```
+
 ### zsh
 
 ```bash
