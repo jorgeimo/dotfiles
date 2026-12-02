@@ -42,6 +42,8 @@ System dependencies that Mason and nvim-treesitter need to install everything:
 brew install tree-sitter-cli   # nvim-treesitter compiles parsers with the `tree-sitter` CLI
 brew install python            # basedpyright and django-language-server need Python >= 3.10
 fnm install --lts              # npm-based tools (html/css/json LSPs, oxlint, oxfmt)
+curl -LsSf https://astral.sh/uv/install.sh | sh   # uv, for Python projects and tools
+uv tool install ty             # Python type checker / LSP (upgrade with `uv tool upgrade ty`)
 ```
 
 ### zsh
