@@ -76,6 +76,14 @@ brew install fnm
 fnm install --lts
 ```
 
+#### zoxide
+
+I use [zoxide](https://github.com/ajeetdsouza/zoxide) as a smarter `cd`: `z foo` jumps to the most used directory matching `foo`, and `zi foo` picks one interactively (needs [fzf](https://github.com/junegunn/fzf)). `.zshrc` expects it to be installed:
+
+```bash
+brew install zoxide fzf
+```
+
 ### AeroSpace
 
 I use [AeroSpace](https://github.com/nikitabobko/AeroSpace) as my tiling window manager, with [JankyBorders](https://github.com/FelixKratz/JankyBorders) to highlight the focused window:

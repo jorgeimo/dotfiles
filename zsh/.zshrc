@@ -126,3 +126,5 @@ fi
 
 # Latex bin fix
 export PATH="/Library/TeX/texbin:$PATH"
+
+eval "$(zoxide init zsh)"
