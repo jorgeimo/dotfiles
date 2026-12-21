@@ -47,6 +47,16 @@ curl -LsSf https://astral.sh/uv/install.sh | sh   # uv, for Python projects and 
 uv tool install ty             # Python type checker / LSP (upgrade with `uv tool upgrade ty`)
 ```
 
+For Typst, Mason installs the LSP (tinymist), which exports a PDF on every save. `<leader>tp` opens it in Skim:
+
+```bash
+brew install typst             # optional, `typst` CLI for templates and terminal builds
+brew install --cask skim       # PDF viewer
+# Make Skim reload changed files without asking
+defaults write net.sourceforge.skim-app.skim SKAutoCheckFileUpdate -bool true
+defaults write net.sourceforge.skim-app.skim SKAutoReloadFileUpdate -bool true
+```
+
 ### zsh
 
 ```bash
