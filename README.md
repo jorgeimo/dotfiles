@@ -105,6 +105,20 @@ brew install borders
 stow aerospace
 ```
 
+### rift
+
+I'm trying [rift](https://github.com/acsandmann/rift) as an alternative to AeroSpace. The config is a port of my AeroSpace one: same keybindings, workspaces 1–9, app rules and gaps, and it starts JankyBorders too. Stop AeroSpace before starting it.
+
+```bash
+brew install acsandmann/tap/rift
+brew tap FelixKratz/formulae
+brew install borders
+stow rift
+rift service start   # installs a launchd service that also starts at login
+```
+
+Grant Accessibility on first run. rift needs "Displays have separate Spaces" turned on (the macOS default). Config changes hot-reload, except `run_on_start`, which needs `rift service restart`.
+
 ### Ghostty
 
 I use [Ghostty](https://ghostty.org/) as my terminal.
