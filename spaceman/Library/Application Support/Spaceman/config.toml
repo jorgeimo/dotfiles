@@ -1,0 +1,74 @@
+# Spaceman config, ported from my rift / AeroSpace setup
+# Reference: https://github.com/anomalyco/spaceman/blob/dev/docs/configuration.md
+# Example:   https://github.com/anomalyco/spaceman/blob/dev/config.example.toml
+#
+# The built-in shortcuts already match AeroSpace's (Option = alt):
+#   alt+1..0 / alt+shift+1..0   switch to / move window to workspace
+#   alt+h/j/k/l                 focus
+#   alt+shift+h/j/k/l           move or nest the tile
+#   alt+/                       flip the split axis
+#   alt+- / alt+=               shrink / grow by 50pt
+#   alt+tab                     previous workspace
+#   alt+shift+tab               move workspace to the next display
+#   alt+shift+space             float / retile
+#   alt+shift+f                 fullscreen layout
+#   alt+` / alt+shift+`         next / previous window on the workspace
+
+version = 1
+
+[settings]
+hud = true
+hud_style = "icons"
+hud_position = "bottom"
+
+# "columns" adds new windows side by side, like AeroSpace's tiles;
+# "dwindle" (the default) splits the focused tile along its longer side.
+layout = "columns"
+
+# Like AeroSpace's on-focused-monitor-changed = move-mouse monitor-lazy-center
+mouse_follows_focus = "display"
+
+# Each display gets its own workspaces 1-10, like rift's per_display mode
+per_display_workspaces = true
+
+[settings.gaps]
+inner = 6
+outer = 6
+
+# Assign apps to workspaces on launch (first match wins)
+[[rules]]
+bundle_id = "app.zen-browser.zen"
+action = "route"
+workspace = 1
+windows = "all"
+
+[[rules]]
+bundle_id = "com.pauldavis.crest"
+action = "route"
+workspace = 1
+windows = "all"
+
+[[rules]]
+bundle_id = "com.mitchellh.ghostty"
+action = "route"
+workspace = 2
+windows = "all"
+
+[[rules]]
+bundle_id = "com.utmapp.UTM"
+action = "route"
+workspace = 3
+windows = "all"
+
+[shortcuts]
+defaults = true
+modifier = "alt"
+
+# Extra bindings on top of the defaults
+[shortcuts.bindings]
+"alt+f" = "fullscreen"         # AeroSpace/rift muscle memory (alt+shift+f also works)
+"alt+shift+r" = "balance"      # was service mode + r
+
+[labs]
+# Spaceman's own focus ring, instead of JankyBorders
+focus_border = true

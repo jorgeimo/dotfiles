@@ -119,6 +119,18 @@ rift service start   # installs a launchd service that also starts at login
 
 Grant Accessibility on first run. rift needs "Displays have separate Spaces" turned on (the macOS default). Config changes hot-reload, except `run_on_start`, which needs `rift service restart`.
 
+### Spaceman
+
+I'm now trying [Spaceman](https://github.com/anomalyco/spaceman) instead of rift, with the same keybindings, workspaces and app rules. Stop AeroSpace and rift before starting it.
+
+```bash
+brew install --cask anomalyco/tap/spaceman
+stow --no-folding spaceman   # links only config.toml, so Spaceman's state files stay out of the repo
+open /Applications/Spaceman.app
+```
+
+Grant it access in System Settings > Privacy & Security on first run, and turn on "Launch at Login" from its menu bar icon.
+
 ### Ghostty
 
 I use [Ghostty](https://ghostty.org/) as my terminal.
